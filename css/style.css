@@ -1,24 +1,7 @@
 /* Provided. You may add to it. */
-:root {
-  --bs-primary-bg: #00754a;
-  --bs-primary-fg: light-dark(#006241, #d4e9e2);
-  --bs-primary-border: light-dark(#00754a, #9bd4bb);
-  --bs-primary-focus-ring: #9bd4bb;
-  --bs-primary-contrast: #ffffff;
-  --bs-bg-body: light-dark(#f2f0eb, #1e3932);
-  --bs-fg-body: light-dark(#1e3932, #ffffff);
-}
-
-.btn-solid.theme-primary {
-  --bs-theme-bg: #00754a;
-  --bs-theme-contrast: #ffffff;
-}
-
 .is-saved {
   outline: 3px solid var(--bs-primary-border);
 }
-
 .filter-btn.is-active {
   outline: 3px solid var(--bs-primary-border);
 }
-
